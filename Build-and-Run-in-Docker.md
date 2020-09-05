@@ -28,7 +28,7 @@ When `weather_api_test_cover` container finishes its execution, access generated
 
 ### Performance
 
-When `node_api_test_performance` container finishes its execution, access generated performance report on `logs/performance.log` or run:
+When `weather_api_test_performance` container finishes its execution, access generated performance report on `logs/performance.log` or run:
 
 ```console
 npm run performance:report
